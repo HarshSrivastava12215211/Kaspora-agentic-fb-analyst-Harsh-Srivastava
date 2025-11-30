@@ -1,0 +1,4 @@
+pandas
+pyyaml
+python-dotenv
+google-generativeai>=0.7.2

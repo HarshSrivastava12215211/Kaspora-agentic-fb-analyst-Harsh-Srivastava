@@ -1,0 +1,107 @@
+[
+  {
+    "campaign": "WOMEN Cotton Classics",
+    "original": "Hot & comfy: women bras now 20% off \u2014 feel the difference.",
+    "variants": [
+      {
+        "headline": "20% Off Women's Cotton Bras!",
+        "text": "Hot & comfy cotton bras. Feel the difference today!",
+        "cta": "Shop Now"
+      },
+      {
+        "headline": "Comfy Cotton Bras - 20% Off!",
+        "text": "Experience the comfort of our classic cotton bras. Limited time offer.",
+        "cta": "Discover Savings"
+      },
+      {
+        "headline": "Hot & Comfy Bras - 20% Off",
+        "text": "Feel the difference with our breathable, comfortable cotton bras for women.",
+        "cta": "Shop the Sale"
+      }
+    ]
+  },
+  {
+    "campaign": "Men Bold Colors Drop",
+    "original": "All\u2011day comfort, zero pinch \u2014 try our men briefs!",
+    "variants": [
+      {
+        "headline": "All-Day Comfort Men's Briefs",
+        "text": "Experience zero pinch and all-day comfort with our new briefs.",
+        "cta": "Try Them Now"
+      },
+      {
+        "headline": "Comfort You Can Count On",
+        "text": "New men's briefs designed for all-day wear. No pinch, no fuss.",
+        "cta": "Shop Comfort"
+      },
+      {
+        "headline": "Say Goodbye to Pinches!",
+        "text": "Discover the ultimate in comfort with our new men's briefs.",
+        "cta": "Explore Briefs"
+      }
+    ]
+  },
+  {
+    "campaign": "Men Bold Colors Drop",
+    "original": "Hot & comfy: men athletic briefs now 20% off \u2014 feel the difference.",
+    "variants": [
+      {
+        "headline": "20% Off Men's Athletic Briefs!",
+        "text": "Hot & comfy athletic briefs for men. Feel the difference during your workout!",
+        "cta": "Shop Now"
+      },
+      {
+        "headline": "Athletic Briefs Sale - 20% Off",
+        "text": "Experience the comfort and support of our athletic briefs. Limited time offer.",
+        "cta": "Discover Savings"
+      },
+      {
+        "headline": "Performance Briefs - 20% Off",
+        "text": "Hot & comfy athletic briefs built for your active lifestyle. ",
+        "cta": "Shop the Sale"
+      }
+    ]
+  },
+  {
+    "campaign": "Men Bold Colors Drop",
+    "original": "Doctors recommend breathable microfiber \u2014 meet our men inner vests.",
+    "variants": [
+      {
+        "headline": "Breathable Microfiber Inner Vests",
+        "text": "Recommended by doctors for ultimate comfort. Try our men's inner vests.",
+        "cta": "Shop Vests"
+      },
+      {
+        "headline": "Doctor Recommended Comfort",
+        "text": "Discover the breathable comfort of our men's microfiber inner vests.",
+        "cta": "Learn More"
+      },
+      {
+        "headline": "Breathable Vests for Men",
+        "text": "Microfiber inner vests for all-day comfort and breathability.",
+        "cta": "Find Your Fit"
+      }
+    ]
+  },
+  {
+    "campaign": "women seamless everyday",
+    "original": "Seamless confidence for every day \u2014 new women sports bras.",
+    "variants": [
+      {
+        "headline": "Seamless Sports Bras for Everyday",
+        "text": "Experience seamless confidence with our new sports bras. Perfect for any activity.",
+        "cta": "Shop Now"
+      },
+      {
+        "headline": "Everyday Comfort & Support",
+        "text": "New seamless sports bras designed for your active lifestyle. ",
+        "cta": "Discover Comfort"
+      },
+      {
+        "headline": "Seamless Confidence - New Sports Bras",
+        "text": "Perfect fit and support, every day. Try our new women's seamless sports bras.",
+        "cta": "Explore Styles"
+      }
+    ]
+  }
+]

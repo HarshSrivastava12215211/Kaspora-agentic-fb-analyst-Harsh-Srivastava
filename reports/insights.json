@@ -1,0 +1,22 @@
+[
+  {
+    "hypothesis": "The ROAS has seasonal fluctuations, with potential dips during certain times of the month or week.",
+    "supported": true,
+    "confidence_final": 0.6
+  },
+  {
+    "hypothesis": "Low CTR campaigns are negatively impacting overall ROAS.",
+    "supported": true,
+    "confidence_final": 0.7
+  },
+  {
+    "hypothesis": "The performance of the top campaigns heavily influences the overall ROAS.",
+    "supported": true,
+    "confidence_final": 0.8
+  },
+  {
+    "hypothesis": "Creative fatigue is causing the low CTR in some campaigns.",
+    "supported": true,
+    "confidence_final": 0.5
+  }
+]

@@ -1,0 +1,29 @@
+My Goal was to follow the instructions carefully that's why I haven't use LangChain or LangGraph and made the Assignment with pure logic and no frameworks
+
+The Pipeline foes like this 
+
+Query → Planner -> DataAgent -> InsightAgent -> Evaluator -> CreativeAgent -> Reports
+
+Planner -:
+I mad ethe Planner minimal it only breaks the user query into small tasks
+I kept the output format wasy so that orchestrator don't breaks
+
+DataAgent -:
+I wrote this logic by myself and after taking the help of few Blogs Posts present over the google
+It computes CTR, ROAS, top campagins and low CTR creatives.
+
+
+InsightAgent -: 
+I used Gemini 2.0 because its free unlike the openAI API
+I kept the prompt and direct so that the model give stable JSON
+
+Evaluator -:
+I intentionally kept this simple
+It uses basic numeric checks to compute hypothesis
+
+Creative_agent -:
+This takes low CTR adds and giver better variants.
+
+Orchestrator -:
+This file runs all the given agents in order, leading to the better automation of all the process in a simple way.
+
